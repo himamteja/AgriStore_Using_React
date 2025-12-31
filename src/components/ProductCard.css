@@ -1,0 +1,281 @@
+/* =========================================
+   🌾 AGRISTORE PRODUCT CARD 3.0  
+   Ultra-Premium • Soft Glow • Elegant • Clean
+========================================= */
+
+/* Card Wrapper */
+.product-card {
+  background: linear-gradient(145deg, #1a2f1a, #122412);
+  border: 1px solid rgba(130, 255, 130, 0.12);
+  border-radius: 18px;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.35s ease;
+  cursor: pointer;
+
+  /* Soft shadow depth */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Soft FLOATING EFFECT */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px rgba(90, 255, 120, 0.15);
+  border-color: rgba(130, 255, 150, 0.25);
+}
+
+/* Shine sweep */
+.product-card::before {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -80%;
+  width: 250%;
+  height: 250%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.06),
+    transparent
+  );
+  transform: rotate(15deg);
+  transform: rotate(15deg);
+  transition: 0.7s ease;
+  pointer-events: none;
+}
+
+.product-card:hover::before {
+  top: 120%;
+  left: 100%;
+}
+
+/* Subtle Glow Overlay */
+.product-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 30%,
+    rgba(120, 255, 150, 0.08),
+    transparent 70%
+  );
+  opacity: 0;
+  opacity: 0;
+  transition: 0.4s ease;
+  pointer-events: none;
+}
+
+.product-card:hover::after {
+  opacity: 1;
+}
+
+/* Discount Badge */
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #51c65b;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 0 8px rgba(80, 255, 120, 0.4);
+  animation: badgePop 0.35s ease;
+}
+
+@keyframes badgePop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Image Area */
+.image-container {
+  width: 100%;
+  height: 210px;
+  background: rgba(0, 0, 0, 0.22);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.35s ease;
+}
+
+.product-card:hover .image-container {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: 0.2s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.02);
+}
+
+/* Content Section */
+.card-content {
+  padding-top: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.product-name {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #eaffec;
+  margin-bottom: 10px;
+  letter-spacing: 0.3px;
+  transition: 0.3s ease;
+}
+
+.product-card:hover .product-name {
+  color: #b7ffbf;
+}
+
+/* Rating Section */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.stars {
+  color: #51c65b;
+  font-size: 1rem;
+  text-shadow: 0 0 6px rgba(80, 255, 120, 0.25);
+}
+
+.rating-value {
+  color: #c1ffcb;
+  font-size: 0.9rem;
+}
+
+.bestseller-tag {
+  margin-left: auto;
+  background: rgba(76, 175, 80, 0.15);
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  color: #8aff95;
+  border-radius: 8px;
+  border: 1px solid rgba(160, 255, 160, 0.35);
+}
+
+/* Price Section */
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.price {
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: #98ffad;
+  text-shadow: 0 0 6px rgba(70, 255, 120, 0.25);
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.9rem;
+}
+
+/* Add to Cart Button */
+.add-btn {
+  width: 100%;
+  padding: 13px;
+  background: #51c65b;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  cursor: pointer;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  z-index: 5;
+}
+
+.add-btn:hover {
+  transform: translateY(-4px);
+  background: #66de6d;
+  box-shadow: 0 0 14px rgba(120, 255, 150, 0.35);
+}
+
+/* Wishlist Button */
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+  transition: 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.wishlist-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.1);
+}
+
+.wishlist-btn.active {
+  background: rgba(255, 100, 100, 0.2);
+  border: 1px solid rgba(255, 100, 100, 0.4);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .product-card {
+    padding: 14px;
+  }
+
+  .image-container {
+    height: 180px;
+  }
+
+  .product-name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    padding: 12px;
+  }
+
+  .image-container {
+    height: 160px;
+  }
+
+  .product-name {
+    font-size: 0.92rem;
+  }
+}

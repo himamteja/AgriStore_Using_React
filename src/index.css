@@ -1,0 +1,122 @@
+/* ========================================
+   🌿 AGRISTORE GLOBAL RESET (PRO VERSION)
+   Smooth • Clean • Modern • Optimized
+======================================== */
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent; /* Removes mobile click highlight */
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Better scrolling for navbar */
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-primary);
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Better floating glow — brighter + elegant */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(120, 255, 150, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 80% 75%,
+      rgba(90, 220, 120, 0.15),
+      transparent 65%
+    ),
+    radial-gradient(
+      circle at 50% 120%,
+      rgba(70, 180, 100, 0.12),
+      transparent 70%
+    );
+  pointer-events: none;
+  filter: blur(40px);
+  opacity: 0.8;
+  animation: mistMove 10s ease-in-out infinite alternate;
+}
+
+/* same animation you had — improved visually */
+@keyframes mistMove {
+  0% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth animations everywhere */
+:root {
+  --transition: 0.25s ease;
+  --transition-fast: 0.15s ease;
+  --transition-slow: 0.4s ease;
+}
+
+/* Remove default button styling */
+button {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Clean images */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Custom Scrollbar - Green Agri Theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d160d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(76, 175, 80, 0.45);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(76, 255, 120, 0.6);
+}
+
+/* Text Selection */
+::selection {
+  background: rgba(100, 255, 150, 0.35);
+  color: white;
+}
